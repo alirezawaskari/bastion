@@ -7,8 +7,8 @@ factory-boy==3.3.1
 faker==28.4.1
 ruff==0.6.9
 mypy==1.13.0
-django-stubs[compatible-mypy]==5.1.1
-djangorestframework-stubs==3.15.1
+django-stubs[compatible-mypy]==5.2.9
+djangorestframework-stubs==3.16.9
 bandit==1.7.10
 pip-audit==2.7.3
 freezegun==1.5.1
